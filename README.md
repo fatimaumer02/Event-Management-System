@@ -3,19 +3,17 @@
 *Transform Events, Ignite Connections, Level the Future*
 
 ![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)
-![Node.js](https://img.shields.io/badge/Node.js-14+-green.svg)
 ![React](https://img.shields.io/badge/React-18+-blue.svg)
+![Firebase](https://img.shields.io/badge/Firebase-9+-orange.svg)
 
 *Built with the best tools and technologies:*
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=flat&logo=firebase&logoColor=black)
 
 ## Table of Contents
 
@@ -28,21 +26,23 @@
 
 ## Overview
 
-Event-Management-System is a modern, React-powered platform designed to streamline event organization and user engagement. Built with Vue for rapid development and Node.js for seamless styling, it offers a robust foundation for creating dynamic event websites.
+Event-Management-System is a modern, React-powered platform designed to streamline event organization and user engagement. Built with React.js for dynamic user interfaces and Tailwind CSS for rapid styling, it offers a robust foundation for creating dynamic event websites with real-time data management.
 
 ### Why Event-Management-System?
 
 This project simplifies building scalable, styled, and secure event management applications. The core features include:
 
-🚀 **Fast Development:** Utilizes Vite and React for quick setup and hot module replacement.
+🚀 **Fast Development:** Utilizes React.js for component-based development and quick UI rendering.
 
-🎨 **Seamless Styling:** Integrates Tailwind CSS for consistent, utility-first design.
+🎨 **Seamless Styling:** Integrates Tailwind CSS for consistent, utility-first responsive design.
 
-🔒 **Secure Authentication:** Implements Firebase for user sign-in and data management.
+🔒 **Secure Authentication:** Implements Firebase Authentication for secure user sign-in and management.
 
-🧩 **Modular Architecture:** Comprises reusable components for routing, navigation, dashboards, and pages.
+🗄️ **Real-time Database:** Uses Firestore for real-time data synchronization and event management.
 
-⚡ **Code Quality:** Enforces best practices with ESLint configuration.
+🧩 **Modular Architecture:** Comprises reusable React components for routing, navigation, dashboards, and pages.
+
+⚡ **Modern HTML5:** Built with semantic HTML5 structure for better accessibility and SEO.
 
 🔧 **Extensible:** Supports easy customization and scaling for complex event platforms.
 
@@ -53,7 +53,12 @@ This project simplifies building scalable, styled, and secure event management a
 This project requires the following dependencies:
 
 - **Programming Language:** JavaScript
+- **Frontend Framework:** React.js
+- **Styling Framework:** Tailwind CSS
+- **Backend Service:** Firebase
+- **Database:** Firestore
 - **Package Manager:** Npm
+- **Node.js:** Version 14+ required
 
 ### Installation
 
@@ -79,6 +84,23 @@ Using `npm`:
 npm install
 ```
 
+4. **Set up Firebase configuration:**
+
+Create a `.env` file in the root directory and add your Firebase configuration:
+
+```env
+REACT_APP_FIREBASE_API_KEY=your_api_key
+REACT_APP_FIREBASE_AUTH_DOMAIN=your_project.firebaseapp.com
+REACT_APP_FIREBASE_PROJECT_ID=your_project_id
+REACT_APP_FIREBASE_STORAGE_BUCKET=your_project.appspot.com
+REACT_APP_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
+REACT_APP_FIREBASE_APP_ID=your_app_id
+```
+
+5. **Initialize Firestore database:**
+
+Set up your Firestore database in the Firebase console with appropriate security rules.
+
 ### Usage
 
 Run the project with:
@@ -86,17 +108,23 @@ Run the project with:
 Using `npm`:
 
 ```bash
-npm start
+npm run dev
 ```
 
 ### Testing
 
-Event-management-system uses the **Jest framework** test framework. Run the test suite with:
+Event-management-system uses the **React Testing Library** and **Jest** framework for testing. Run the test suite with:
 
 Using `npm`:
 
 ```bash
 npm test
+```
+
+For coverage reports:
+
+```bash
+npm run test:coverage
 ```
 
 ---
